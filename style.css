@@ -1,0 +1,45 @@
+body {
+  background-color: #f0f0f8; /* color suave */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  padding: 20px;
+}
+h1 {
+  font-size: 2.5rem;
+  color: #4f46e5; /* morado bonito */
+  text-shadow: 1px 1px 4px rgba(79, 70, 229, 0.5);
+  margin-bottom: 20px;
+}
+img {
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+p, li {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+ol {
+  margin-left: 20px;
+  color: #555;
+  font-weight: 600;
+}
+
+p {
+  opacity: 0;               /* empieza invisible */
+  transform: translateY(20px); /* empieza abajo */
+  animation: fadeUp 1s ease-out forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;             /* termina visible */
+    transform: translateY(0); /* termina en posición normal */
+  }
+}
